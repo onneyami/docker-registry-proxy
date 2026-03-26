@@ -1,0 +1,10 @@
+nexus/data/
+nexus/admin.password
+
+.docker/
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
