@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  nexus:
+    image: sonatype/nexus3:3.68.0
+    container_name: nexus
+    ports:
+      - "8081:8081"   # Nexus web UI
+      - "8082:8082"   # Docker proxy registry (HTTP)
+      - "8083:8083"   # Docker hosted registry (для собственных образов)
+    volumes:
+      - ./data:/nexus-data
+    environment:
+      - INSTALL4J_ADD_VM_PARAMS=-Xms1200m -Xmx1200m -XX:MaxDirectMemorySize=2G
+    restart: unless-stopped
