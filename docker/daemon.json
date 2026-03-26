@@ -1,0 +1,4 @@
+{
+  "registry-mirrors": ["http://localhost:8082"],
+  "insecure-registries": ["localhost:8082"]
+}
